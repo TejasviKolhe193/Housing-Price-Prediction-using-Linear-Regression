@@ -2,7 +2,7 @@ This project implements a Linear Regression model using Python's `scikit-learn` 
 
 1. Data Preparation
 The first step is to clean and format the raw data so the model can understannd it.
-Load Data: It reads the `Housing.csv` file into a data structure. 
+Load Data: It reads the 'Housing.csv' file into a data structure. 
 Encode Text Features: It converts the text-based features, i.e., the 'yes'/'no' cpljmns into the numbers '1' and '0'. It also assigns an ordered numerical value (0, 1, or 2) to the furnishing status.
 
 2. Splitting the Data
