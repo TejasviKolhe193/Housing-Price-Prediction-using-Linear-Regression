@@ -1,4 +1,4 @@
-This project implements a Linear Regression model using Python's `scikit-learn` library to predict house prices based on features like area, number of bathrooms, and location details.
+This project implements a Linear Regression model using Python's scikit-learn library to predict house prices based on features like area, number of bathrooms, and location details.
 
 1. Data Preparation
 The first step is to clean and format the raw data so the model can understannd it.
